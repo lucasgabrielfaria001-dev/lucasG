@@ -1,0 +1,52 @@
+{
+  "livros": [
+    {
+      "id": 1,
+      "titulo": "A Pirâmide Invertida",
+      "autor": "Jonathan Wilson",
+      "ano": 2008,
+      "sinopse": "A obra definitiva sobre a história da tática no futebol, desde as raízes do jogo moderno até a consolidação de sistemas como o 4-2-3-1 e a pressão alta.",
+      "capa": "https://images-na.ssl-images-amazon.com/images/P/B01NGT6V83.01.LZZZZZZZ.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Guardiola confidencial",
+      "autor": "Martí Perarnau",
+      "ano": 2014,
+      "sinopse": "Um acesso sem precedentes aos bastidores do primeiro ano de Pep Guardiola no Bayern de Munique, revelando seu perfeccionismo e métodos de treinamento inovadores.",
+      "capa": "https://images-na.ssl-images-amazon.com/images/P/8569214006.01.LZZZZZZZ.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Futebol ao Sol e à Sombra",
+      "autor": "Eduardo Galeano",
+      "ano": 1995,
+      "sinopse": "Com maestria e lirismo, Galeano celebra os ídolos e as paixões do futebol mundial, denunciando também a mercantilização do esporte e a perda da poesia do jogo.",
+      "capa": "https://images-na.ssl-images-amazon.com/images/P/8525431419.01.LZZZZZZZ.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Estrela Solitária - Um Brasileiro Chamado Garrincha",
+      "autor": "Ruy Castro",
+      "ano": 1995,
+      "sinopse": "Uma biografia fascinante sobre Mané Garrincha, um brasileiro icônico do futebol que tinha o drible como sua principal arma, superando adversidades e tragédias pessoais.",
+      "capa": "https://images.unsplash.com/photo-1431324155629-1a6d0a11f479?w=500&q=80&fit=crop"
+    },
+    {
+      "id": 5,
+      "titulo": "Os números do jogo",
+      "autor": "Chris Anderson & David Sally",
+      "ano": 2013,
+      "sinopse": "Por que o número de escanteios não aumenta a chance de vitória? Uma visão analítica e focada em estatísticas avançadas (Data Analytics) no futebol moderno.",
+      "capa": "https://images.unsplash.com/photo-1517740529550-9d224b4ea07d?w=500&q=80&fit=crop"
+    },
+    {
+      "id": 6,
+      "titulo": "A Dança dos Deuses",
+      "autor": "Hilário Franco Júnior",
+      "ano": 2007,
+      "sinopse": "Explora as raízes profundas, quase religiosas, que o futebol fincou pelo mundo, especialmente na cultura brasileira e na formação da identidade nacional.",
+      "capa": "https://images.unsplash.com/photo-1522778526582-1481bd2cd7e9?w=500&q=80&fit=crop"
+    }
+  ]
+}

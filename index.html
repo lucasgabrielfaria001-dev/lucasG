@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutLibrary | Livros de Futebol</title>
+    <meta name="description"
+        content="Sua biblioteca dinâmica de livros sobre táticas, biografias e histórias do futebol mundial.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero" id="pagina-inicial">
+        <nav class="navbar">
+            <div class="logo">Fut<span class="logo-highlight">Library</span></div>
+            <ul class="nav-links">
+                <li><a href="#pagina-inicial">Início</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="#login" class="nav-login" id="open-login">Login</a>
+                <a href="#cadastro" class="btn-primary btn-small" id="open-cadastro">Cadastro</a>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <h1 class="hero-title">A História do Futebol em <br><span class="text-gradient">Suas Mãos</span></h1>
+            <p class="hero-subtitle">Mergulhe nas melhores biografias, contos dramáticos e esquemas táticos que
+                revolucionaram o esporte mais amado do mundo.</p>
+            <a href="#catalogo" class="btn-primary">Explorar Livros</a>
+        </div>
+
+        <!-- Elemento decorativo visual background -->
+        <div class="glass-orb orb-1"></div>
+        <div class="glass-orb orb-2"></div>
+    </header>
+
+    <main class="container">
+        <section id="catalogo" class="catalog-section">
+            <h2 class="section-title">Nosso Catálogo</h2>
+
+            <!-- Grid vazio inicialmente -->
+            <div class="grid-books" id="book-list">
+                <!-- Os livros reais serão injetados aqui via script.js utilizando o banco.json -->
+            </div>
+
+            <!-- Animação visual temporária enquanto o fetch executa -->
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Carregando as lendas...</p>
+            </div>
+        </section>
+
+        <section id="sobre" class="about-section glass-panel">
+            <h2 class="section-title">Sobre a FutLibrary</h2>
+            <p>Um projeto elegante e moderno dedicado a compartilhar as maiores histórias e os ensinamentos cruciais de
+                grandes jogadores e técnicos lendários. Aqui é o reduto dos amantes do esporte bretão.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 FutLibrary. Todos os direitos reservados. Código construído com paixão.</p>
+    </footer>
+
+    <!-- Modal de Cadastro -->
+    <div class="modal-overlay" id="signup-modal">
+        <div class="modal-content glass-panel">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 class="modal-title">Crie sua <span class="logo-highlight">Conta</span></h2>
+            <p class="modal-subtitle">Junte-se à FutLibrary e salve milhares de livros.</p>
+            
+            <form class="signup-form" id="signup-form">
+                <div class="input-group">
+                    <label for="name">Nome completo</label>
+                    <input type="text" id="name" placeholder="Pelé da Silva..." required>
+                </div>
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="camisa10@exemplo.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-primary w-100">Finalizar Cadastro</button>
+            </form>
+
+            <div id="signup-success" style="display: none; text-align: center; padding: 2rem 0;">
+                <svg width="64" height="64" fill="none" stroke="var(--primary)" stroke-width="2" viewBox="0 0 24 24" style="margin: 0 auto 1.5rem auto; display: block;">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Cadastro concluído!</h3>
+                <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.05rem;">Bem-vindo ao maior acervo do esporte.</p>
+                <button type="button" class="btn-primary w-100" id="close-success-btn">Começar a Explorar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Login -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content glass-panel">
+            <button class="close-modal" id="close-login-modal">&times;</button>
+            <h2 class="modal-title">Bem de volta!</h2>
+            <p class="modal-subtitle">Entre para acessar sua estante de livros.</p>
+            
+            <form class="signup-form" id="login-form">
+                <div class="input-group">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" placeholder="camisa10@exemplo.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-primary w-100">Entrar</button>
+            </form>
+
+            <div id="login-success" style="display: none; text-align: center; padding: 2rem 0;">
+                <svg width="64" height="64" fill="none" stroke="var(--primary)" stroke-width="2" viewBox="0 0 24 24" style="margin: 0 auto 1.5rem auto; display: block;">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Acesso Permitido!</h3>
+                <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.05rem;">Buscando sua estante de táticas...</p>
+                <button type="button" class="btn-primary w-100" id="close-login-success-btn">Continuar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Aplicação do Javascript assíncrono final no body -->
+    <script src="script.js"></script>
+</body>
+
+</html>
